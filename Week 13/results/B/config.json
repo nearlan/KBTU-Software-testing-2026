@@ -1,0 +1,38 @@
+{
+ "desc": "modified: 5 workers, list 50 ms / view 30 ms / search 200 ms, mix 60/30/10",
+ "target_env": {
+  "WORKERS": "5",
+  "WORK_LIST": "0.05",
+  "WORK_VIEW": "0.03",
+  "WORK_SEARCH": "0.20"
+ },
+ "mix": "6,3,1",
+ "levels": [
+  [
+   20,
+   5
+  ],
+  [
+   50,
+   10
+  ],
+  [
+   80,
+   20
+  ],
+  [
+   100,
+   20
+  ],
+  [
+   150,
+   25
+  ],
+  [
+   200,
+   50
+  ]
+ ],
+ "warmup_s": 15,
+ "measure_s": 90
+}

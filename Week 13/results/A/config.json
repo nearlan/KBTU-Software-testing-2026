@@ -1,0 +1,34 @@
+{
+ "desc": "class baseline: 5 workers, 50 ms everywhere, mix 70/30/0",
+ "target_env": {
+  "WORKERS": "5",
+  "WORK_LIST": "0.05",
+  "WORK_VIEW": "0.05",
+  "WORK_SEARCH": "0.20"
+ },
+ "mix": "7,3,0",
+ "levels": [
+  [
+   20,
+   5
+  ],
+  [
+   50,
+   10
+  ],
+  [
+   100,
+   20
+  ],
+  [
+   150,
+   25
+  ],
+  [
+   200,
+   50
+  ]
+ ],
+ "warmup_s": 15,
+ "measure_s": 90
+}

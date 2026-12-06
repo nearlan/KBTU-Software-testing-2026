@@ -1,0 +1,672 @@
+{
+ "note": "process % is of ONE logical CPU (100 = one core busy); system % is of the whole machine",
+ "window_start_s": 20.0,
+ "target": {
+  "mean": 2.1,
+  "max": 9.1
+ },
+ "locust": {
+  "mean": 6.4,
+  "max": 38.0
+ },
+ "system": {
+  "mean": 9.4,
+  "max": 23.3
+ },
+ "samples": [
+  {
+   "t": 1.0,
+   "target": 0.0,
+   "locust": 69.7,
+   "system": 14.1
+  },
+  {
+   "t": 2.0,
+   "target": 1.5,
+   "locust": 25.7,
+   "system": 12.6
+  },
+  {
+   "t": 3.1,
+   "target": 6.1,
+   "locust": 6.1,
+   "system": 38.9
+  },
+  {
+   "t": 4.1,
+   "target": 3.0,
+   "locust": 10.5,
+   "system": 30.7
+  },
+  {
+   "t": 5.1,
+   "target": 1.5,
+   "locust": 4.6,
+   "system": 19.2
+  },
+  {
+   "t": 6.2,
+   "target": 3.0,
+   "locust": 7.6,
+   "system": 19.5
+  },
+  {
+   "t": 7.2,
+   "target": 3.0,
+   "locust": 16.7,
+   "system": 19.2
+  },
+  {
+   "t": 8.2,
+   "target": 13.6,
+   "locust": 18.2,
+   "system": 9.9
+  },
+  {
+   "t": 9.3,
+   "target": 1.5,
+   "locust": 9.1,
+   "system": 14.6
+  },
+  {
+   "t": 10.3,
+   "target": 3.0,
+   "locust": 36.3,
+   "system": 15.5
+  },
+  {
+   "t": 11.3,
+   "target": 1.5,
+   "locust": 10.6,
+   "system": 12.2
+  },
+  {
+   "t": 12.4,
+   "target": 0.0,
+   "locust": 3.0,
+   "system": 5.0
+  },
+  {
+   "t": 13.4,
+   "target": 0.0,
+   "locust": 4.5,
+   "system": 14.1
+  },
+  {
+   "t": 14.4,
+   "target": 6.1,
+   "locust": 18.2,
+   "system": 14.6
+  },
+  {
+   "t": 15.5,
+   "target": 1.5,
+   "locust": 19.7,
+   "system": 26.8
+  },
+  {
+   "t": 16.5,
+   "target": 3.0,
+   "locust": 16.6,
+   "system": 8.6
+  },
+  {
+   "t": 17.5,
+   "target": 1.5,
+   "locust": 3.1,
+   "system": 9.7
+  },
+  {
+   "t": 18.5,
+   "target": 0.0,
+   "locust": 3.0,
+   "system": 24.9
+  },
+  {
+   "t": 19.6,
+   "target": 1.5,
+   "locust": 0.0,
+   "system": 7.1
+  },
+  {
+   "t": 20.6,
+   "target": 1.5,
+   "locust": 1.5,
+   "system": 6.7
+  },
+  {
+   "t": 21.6,
+   "target": 0.0,
+   "locust": 3.0,
+   "system": 9.2
+  },
+  {
+   "t": 22.6,
+   "target": 0.0,
+   "locust": 3.0,
+   "system": 7.8
+  },
+  {
+   "t": 23.7,
+   "target": 0.0,
+   "locust": 3.0,
+   "system": 15.9
+  },
+  {
+   "t": 24.7,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 14.3
+  },
+  {
+   "t": 25.7,
+   "target": 4.5,
+   "locust": 15.1,
+   "system": 23.3
+  },
+  {
+   "t": 26.8,
+   "target": 0.0,
+   "locust": 3.1,
+   "system": 18.3
+  },
+  {
+   "t": 27.8,
+   "target": 1.5,
+   "locust": 1.5,
+   "system": 11.9
+  },
+  {
+   "t": 28.8,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 5.6
+  },
+  {
+   "t": 29.8,
+   "target": 3.0,
+   "locust": 21.3,
+   "system": 19.4
+  },
+  {
+   "t": 30.9,
+   "target": 4.6,
+   "locust": 7.6,
+   "system": 7.1
+  },
+  {
+   "t": 31.9,
+   "target": 4.6,
+   "locust": 7.6,
+   "system": 7.9
+  },
+  {
+   "t": 32.9,
+   "target": 1.5,
+   "locust": 3.0,
+   "system": 5.1
+  },
+  {
+   "t": 34.0,
+   "target": 1.5,
+   "locust": 3.0,
+   "system": 7.7
+  },
+  {
+   "t": 35.0,
+   "target": 0.0,
+   "locust": 1.5,
+   "system": 7.1
+  },
+  {
+   "t": 36.0,
+   "target": 4.6,
+   "locust": 22.8,
+   "system": 20.3
+  },
+  {
+   "t": 37.0,
+   "target": 7.6,
+   "locust": 15.2,
+   "system": 14.3
+  },
+  {
+   "t": 38.1,
+   "target": 3.1,
+   "locust": 3.1,
+   "system": 7.5
+  },
+  {
+   "t": 39.1,
+   "target": 1.5,
+   "locust": 3.0,
+   "system": 5.5
+  },
+  {
+   "t": 40.1,
+   "target": 6.1,
+   "locust": 13.7,
+   "system": 16.4
+  },
+  {
+   "t": 41.1,
+   "target": 3.0,
+   "locust": 7.6,
+   "system": 8.1
+  },
+  {
+   "t": 42.2,
+   "target": 0.0,
+   "locust": 3.1,
+   "system": 5.9
+  },
+  {
+   "t": 43.2,
+   "target": 0.0,
+   "locust": 1.5,
+   "system": 7.1
+  },
+  {
+   "t": 44.2,
+   "target": 1.5,
+   "locust": 3.0,
+   "system": 7.9
+  },
+  {
+   "t": 45.3,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 6.2
+  },
+  {
+   "t": 46.3,
+   "target": 0.0,
+   "locust": 9.1,
+   "system": 10.5
+  },
+  {
+   "t": 47.3,
+   "target": 4.5,
+   "locust": 13.6,
+   "system": 10.2
+  },
+  {
+   "t": 48.3,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 7.3
+  },
+  {
+   "t": 49.4,
+   "target": 1.5,
+   "locust": 3.0,
+   "system": 5.8
+  },
+  {
+   "t": 50.4,
+   "target": 1.5,
+   "locust": 18.2,
+   "system": 10.4
+  },
+  {
+   "t": 51.4,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 8.2
+  },
+  {
+   "t": 52.5,
+   "target": 1.5,
+   "locust": 3.0,
+   "system": 9.0
+  },
+  {
+   "t": 53.5,
+   "target": 1.5,
+   "locust": 4.6,
+   "system": 12.8
+  },
+  {
+   "t": 54.5,
+   "target": 0.0,
+   "locust": 1.5,
+   "system": 14.1
+  },
+  {
+   "t": 55.6,
+   "target": 3.0,
+   "locust": 1.5,
+   "system": 13.3
+  },
+  {
+   "t": 56.6,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 15.3
+  },
+  {
+   "t": 57.6,
+   "target": 0.0,
+   "locust": 4.6,
+   "system": 16.1
+  },
+  {
+   "t": 58.6,
+   "target": 3.0,
+   "locust": 12.1,
+   "system": 7.6
+  },
+  {
+   "t": 59.7,
+   "target": 1.5,
+   "locust": 9.1,
+   "system": 6.6
+  },
+  {
+   "t": 60.7,
+   "target": 0.0,
+   "locust": 1.5,
+   "system": 6.3
+  },
+  {
+   "t": 61.7,
+   "target": 0.0,
+   "locust": 4.6,
+   "system": 4.6
+  },
+  {
+   "t": 62.7,
+   "target": 6.1,
+   "locust": 38.0,
+   "system": 12.8
+  },
+  {
+   "t": 63.8,
+   "target": 4.6,
+   "locust": 3.0,
+   "system": 8.7
+  },
+  {
+   "t": 64.8,
+   "target": 3.0,
+   "locust": 10.7,
+   "system": 7.5
+  },
+  {
+   "t": 65.8,
+   "target": 0.0,
+   "locust": 4.5,
+   "system": 7.9
+  },
+  {
+   "t": 66.9,
+   "target": 1.5,
+   "locust": 3.0,
+   "system": 6.7
+  },
+  {
+   "t": 67.9,
+   "target": 0.0,
+   "locust": 1.5,
+   "system": 7.1
+  },
+  {
+   "t": 68.9,
+   "target": 3.1,
+   "locust": 3.1,
+   "system": 7.4
+  },
+  {
+   "t": 69.9,
+   "target": 0.0,
+   "locust": 1.5,
+   "system": 7.2
+  },
+  {
+   "t": 71.0,
+   "target": 6.2,
+   "locust": 1.5,
+   "system": 5.3
+  },
+  {
+   "t": 72.0,
+   "target": 1.5,
+   "locust": 10.6,
+   "system": 8.2
+  },
+  {
+   "t": 73.0,
+   "target": 1.5,
+   "locust": 9.1,
+   "system": 5.5
+  },
+  {
+   "t": 74.1,
+   "target": 3.1,
+   "locust": 3.0,
+   "system": 8.1
+  },
+  {
+   "t": 75.1,
+   "target": 0.0,
+   "locust": 4.6,
+   "system": 7.2
+  },
+  {
+   "t": 76.1,
+   "target": 1.5,
+   "locust": 1.5,
+   "system": 7.4
+  },
+  {
+   "t": 77.1,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 9.1
+  },
+  {
+   "t": 78.2,
+   "target": 1.5,
+   "locust": 4.6,
+   "system": 5.8
+  },
+  {
+   "t": 79.2,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 5.9
+  },
+  {
+   "t": 80.2,
+   "target": 0.0,
+   "locust": 7.7,
+   "system": 8.0
+  },
+  {
+   "t": 81.2,
+   "target": 1.5,
+   "locust": 3.1,
+   "system": 7.4
+  },
+  {
+   "t": 82.3,
+   "target": 1.5,
+   "locust": 12.2,
+   "system": 7.1
+  },
+  {
+   "t": 83.3,
+   "target": 3.0,
+   "locust": 6.1,
+   "system": 12.7
+  },
+  {
+   "t": 84.3,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 13.7
+  },
+  {
+   "t": 85.3,
+   "target": 1.5,
+   "locust": 15.3,
+   "system": 16.0
+  },
+  {
+   "t": 86.4,
+   "target": 1.5,
+   "locust": 10.6,
+   "system": 14.2
+  },
+  {
+   "t": 87.4,
+   "target": 0.0,
+   "locust": 7.7,
+   "system": 16.2
+  },
+  {
+   "t": 88.4,
+   "target": 1.5,
+   "locust": 10.6,
+   "system": 8.9
+  },
+  {
+   "t": 89.4,
+   "target": 1.5,
+   "locust": 6.1,
+   "system": 7.3
+  },
+  {
+   "t": 90.5,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 5.5
+  },
+  {
+   "t": 91.5,
+   "target": 1.5,
+   "locust": 0.0,
+   "system": 6.7
+  },
+  {
+   "t": 92.5,
+   "target": 4.6,
+   "locust": 12.2,
+   "system": 9.8
+  },
+  {
+   "t": 93.6,
+   "target": 3.0,
+   "locust": 12.1,
+   "system": 6.4
+  },
+  {
+   "t": 94.6,
+   "target": 1.5,
+   "locust": 3.0,
+   "system": 7.4
+  },
+  {
+   "t": 95.6,
+   "target": 6.1,
+   "locust": 25.7,
+   "system": 10.0
+  },
+  {
+   "t": 96.7,
+   "target": 3.0,
+   "locust": 21.3,
+   "system": 11.4
+  },
+  {
+   "t": 97.7,
+   "target": 4.6,
+   "locust": 6.1,
+   "system": 9.4
+  },
+  {
+   "t": 98.7,
+   "target": 0.0,
+   "locust": 0.0,
+   "system": 7.5
+  },
+  {
+   "t": 99.7,
+   "target": 1.5,
+   "locust": 1.5,
+   "system": 6.5
+  },
+  {
+   "t": 100.8,
+   "target": 0.0,
+   "locust": 1.5,
+   "system": 5.5
+  },
+  {
+   "t": 101.8,
+   "target": 3.0,
+   "locust": 3.0,
+   "system": 6.0
+  },
+  {
+   "t": 102.8,
+   "target": 4.6,
+   "locust": 6.1,
+   "system": 6.8
+  },
+  {
+   "t": 103.9,
+   "target": 6.1,
+   "locust": 3.0,
+   "system": 7.5
+  },
+  {
+   "t": 104.9,
+   "target": 0.0,
+   "locust": 4.6,
+   "system": 6.6
+  },
+  {
+   "t": 105.9,
+   "target": 1.5,
+   "locust": 3.0,
+   "system": 6.9
+  },
+  {
+   "t": 106.9,
+   "target": 3.0,
+   "locust": 3.0,
+   "system": 8.3
+  },
+  {
+   "t": 108.0,
+   "target": 4.5,
+   "locust": 9.1,
+   "system": 8.1
+  },
+  {
+   "t": 109.0,
+   "target": 9.1,
+   "locust": 15.1,
+   "system": 13.1
+  },
+  {
+   "t": 110.0,
+   "target": 1.5,
+   "locust": 25.9,
+   "system": 9.9
+  },
+  {
+   "t": 111.1,
+   "target": 4.5,
+   "locust": 9.1,
+   "system": 5.9
+  },
+  {
+   "t": 112.1,
+   "target": 7.6,
+   "locust": 0.0,
+   "system": 17.2
+  }
+ ]
+}
